@@ -1,4 +1,4 @@
-​name: Sync Releases from Upstream
+name: Sync Releases from Upstream
 
 on:
   workflow_dispatch:
